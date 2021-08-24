@@ -1,1 +1,0 @@
-https://gist.github.com/CT-1326/5d3176170612f28232d12cab7424ab3d#file-snapwifi2-0-md
